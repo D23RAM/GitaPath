@@ -1,0 +1,142 @@
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  min-height: 2.9rem; padding: 0.55rem 1.6rem;
+  font-family: var(--font-heading); font-size: 0.82rem; font-weight: 500;
+  letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none;
+  border: 1px solid transparent; border-radius: var(--radius); cursor: pointer;
+  transition: background-color 0.3s var(--ease), color 0.3s var(--ease), border-color 0.3s var(--ease), transform 0.3s var(--ease);
+}
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+
+.btn--primary { background: var(--maroon); color: var(--cream); border-color: var(--maroon); }
+.btn--primary:hover { background: var(--brown); border-color: var(--brown); color: var(--cream); }
+
+.btn--secondary { background: transparent; color: var(--brown); border-color: var(--gold); }
+.btn--secondary:hover { background: var(--gold-faint); border-color: var(--maroon); color: var(--brown); }
+
+.btn--small { min-height: 2.4rem; padding: 0.35rem 1.1rem; font-size: 0.72rem; }
+
+.text-link { font-family: var(--font-heading); font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; }
+
+/* ---------- Ornaments ---------- */
+.ornament { display: flex; align-items: center; gap: var(--space-4); max-width: 16rem; margin: var(--space-4) auto 0; }
+.ornament::before, .ornament::after { content: ''; flex: 1; height: 1px; }
+.ornament::before { background: linear-gradient(90deg, transparent, var(--gold)); }
+.ornament::after  { background: linear-gradient(270deg, transparent, var(--gold)); }
+
+/* A tiny diya: a gold bowl with a softly flickering saffron flame */
+.diya { position: relative; display: inline-block; width: 1.1rem; height: 1.2rem; flex: none; }
+.diya::before {
+  content: ''; position: absolute; left: 50%; bottom: 0.4rem;
+  width: 0.38rem; height: 0.7rem; background: var(--saffron);
+  border-radius: 50% 50% 50% 50% / 70% 70% 30% 30%;
+  transform: translateX(-50%); transform-origin: 50% 100%;
+  animation: flicker 3.2s ease-in-out infinite;
+}
+.diya::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 0.5rem;
+  background: var(--gold); border-radius: 0 0 999px 999px;
+}
+
+/* Arched window frame (temple niche) */
+.arch-frame {
+  border: 1px solid var(--gold);
+  border-radius: 12rem 12rem var(--radius) var(--radius) / 5rem 5rem var(--radius) var(--radius);
+  background: var(--paper);
+  outline: 1px solid var(--gold-faint); outline-offset: 6px;
+}
+
+/* ---------- Chapter cards ---------- */
+.chapter-grid { display: grid; gap: var(--space-5); grid-template-columns: 1fr; }
+@media (min-width: 40em) { .chapter-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 64em) { .chapter-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 40em) { .chapter-grid--featured { grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); } }
+
+.chapter-card {
+  display: flex; flex-direction: column; gap: var(--space-3);
+  padding: var(--space-6) var(--space-5) var(--space-5);
+  background: var(--paper);
+  border: 1px solid var(--gold-faint); border-top: 2px solid var(--gold);
+  border-radius: var(--radius);
+  transition: transform 0.4s var(--ease), border-color 0.4s var(--ease), box-shadow 0.4s var(--ease);
+}
+.chapter-card:hover, .chapter-card:focus-within {
+  transform: translateY(-3px); border-color: var(--gold); box-shadow: var(--shadow-soft);
+}
+
+.chapter-card__head { display: flex; align-items: flex-end; gap: var(--space-3); }
+.chapter-card__number {
+  display: grid; place-items: center; width: 2.9rem; height: 3.4rem;
+  font-family: var(--font-heading); font-size: 1.25rem; color: var(--maroon);
+  border: 1px solid var(--gold); border-bottom-width: 2px;
+  border-radius: 999px 999px 0 0; /* a small temple arch */
+}
+.chapter-card__label { font-family: var(--font-heading); font-size: 0.74rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--brown-soft); padding-bottom: 0.25rem; }
+.chapter-card__sanskrit { font-size: 1.15rem; color: var(--maroon); line-height: 1.5; }
+.chapter-card__title { font-size: 1.3rem; }
+.chapter-card__meaning { font-style: italic; color: var(--brown-soft); font-size: 0.98rem; line-height: 1.5; }
+.chapter-card__summary {
+  font-size: 0.96rem; color: var(--brown-soft); line-height: 1.65;
+  display: -webkit-box; -webkit-line-clamp: 5; line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden;
+}
+.chapter-card__summary--empty { font-style: italic; }
+.chapter-card__foot {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-3);
+  margin-top: auto; padding-top: var(--space-4); border-top: 1px solid var(--gold-faint);
+}
+.chapter-card__count { font-size: 0.9rem; color: var(--brown-soft); }
+
+/* ---------- Verses ---------- */
+.verse-card { padding: var(--space-6) 0; text-align: center; }
+.verse-card + .verse-card { border-top: 1px solid var(--gold-faint); }
+.verse-card:focus { outline: none; }
+.verse-card:focus-visible { outline: 2px solid var(--maroon); outline-offset: 4px; }
+
+.verse-card__ref {
+  display: inline-block; margin-bottom: var(--space-5);
+  font-size: 0.8rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--maroon);
+}
+.verse-card__ref::before, .verse-card__ref::after { content: '◆'; margin-inline: 0.7em; font-size: 0.5em; vertical-align: middle; color: var(--gold); }
+
+.sanskrit {
+  font-size: clamp(1.35rem, 3.4vw, 1.8rem); line-height: 2.05; font-weight: 500; color: var(--brown);
+  margin-bottom: var(--space-4);
+}
+.sanskrit__line, .transliteration__line { display: block; }
+
+.transliteration { font-style: italic; color: var(--brown-soft); font-size: 1rem; line-height: 1.75; margin-bottom: var(--space-5); }
+
+.translation {
+  max-width: 38rem; margin-inline: auto; padding-top: var(--space-4);
+  border-top: 1px solid var(--gold-line);
+  font-size: 1.08rem; line-height: 1.8; text-align: center;
+}
+.translation footer { margin-top: var(--space-2); font-size: 0.85rem; color: var(--brown-soft); }
+.translation cite { font-style: normal; }
+.translation--empty { font-style: italic; color: var(--brown-soft); }
+
+/* ---------- Loading / error states ---------- */
+.status { display: grid; justify-items: center; gap: var(--space-3); padding: var(--space-7) var(--space-4); text-align: center; color: var(--brown-soft); }
+.status--loading .diya { transform: scale(1.5); margin-bottom: var(--space-2); }
+.status--error { border: 1px solid var(--gold-line); border-radius: var(--radius); background: var(--paper); color: var(--brown); }
+.status__title { font-family: var(--font-heading); font-size: 1.1rem; color: var(--maroon); }
+.status__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); justify-content: center; margin-top: var(--space-3); }
+.verse-card--error { padding: var(--space-4) 0; }
+
+/* ---------- Pager (verse pages) ---------- */
+.pager { margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--gold-line); }
+.pager__list { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2); }
+.pager__link {
+  display: inline-grid; place-items: center; min-width: 2.6rem; min-height: 2.6rem; padding: 0 0.8rem;
+  font-family: var(--font-heading); font-size: 0.8rem; letter-spacing: 0.08em; text-decoration: none; color: var(--brown);
+  border: 1px solid var(--gold-faint); border-radius: var(--radius);
+  transition: background-color 0.3s var(--ease), border-color 0.3s var(--ease);
+}
+.pager__link:hover { background: var(--gold-faint); border-color: var(--gold); }
+.pager__link.is-current { background: var(--maroon); border-color: var(--maroon); color: var(--cream); }
+
+/* ---------- Reveal-on-load animation (staggered with --i) ---------- */
+.reveal { animation: rise 0.7s var(--ease) both; animation-delay: calc(var(--i, 0) * 70ms); }

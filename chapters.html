@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore Chapters – GitaPath</title>
+  <meta name="description" content="All 18 chapters of the Bhagavad Gita with their Sanskrit names, English titles, summaries and verse counts.">
+  <meta name="theme-color" content="#F8F1E3">
+  <link rel="icon" href="images/gitapath-logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="chapters">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container container--narrow page-hero__inner">
+        <p class="eyebrow">The eighteen chapters</p>
+        <h1 id="page-title">Explore the Chapters</h1>
+        <div class="ornament" aria-hidden="true"><span class="diya"></span></div>
+        <p class="page-hero__lead">The Bhagavad Gita unfolds across eighteen chapters, each a different yoga, or path, towards clarity. Choose a chapter to read its verses in Sanskrit, transliteration and English.</p>
+      </div>
+    </section>
+
+    <section class="section section--flush-top" aria-label="Chapters">
+      <div class="container">
+        <div id="chapter-results" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="js/chapters.js"></script>
+</body>
+</html>
