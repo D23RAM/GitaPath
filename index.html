@@ -1,3 +1,5 @@
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +11,7 @@
   <link rel="icon" href="images/gitapath-logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
@@ -22,21 +24,40 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero__grid">
+      <img class="hero__edge" src="images/hero-left.jpg" alt="" aria-hidden="true" data-optional>
+      <figure class="hero__art">
+        <img src="images/hero-art.jpg"
+             alt="Krishna, seated in a golden chariot, speaks with the warrior Arjuna in warm morning light"
+             decoding="async" fetchpriority="high" data-optional>
+      </figure>
+
+      <div class="container hero__inner">
         <div class="hero__copy">
-          <p class="eyebrow">Wisdom for every journey</p>
-          <h1 id="hero-title">Discover the timeless wisdom of the Bhagavad Gita.</h1>
+          <div class="hero__eyebrow">
+            <span class="icon icon--lotus" aria-hidden="true"></span>
+            <p class="eyebrow">Wisdom for every journey</p>
+          </div>
+          <h1 id="hero-title">Discover the timeless wisdom of the <span class="hero__accent">Bhagavad Gita.</span></h1>
           <p class="hero__lead">Explore the teachings of the Bhagavad Gita, understand its verses, and discover how ancient wisdom can guide everyday life.</p>
           <div class="hero__actions">
-            <a class="btn btn--primary" href="chapters.html">Explore the Chapters</a>
-            <a class="btn btn--secondary" href="#teachings">Discover the Teachings</a>
+            <a class="btn btn--primary btn--large" href="chapters.html"><span class="icon icon--book" aria-hidden="true"></span>Explore the Chapters<span class="icon icon--arrow" aria-hidden="true"></span></a>
+            <a class="btn btn--secondary btn--large" href="#teachings"><span class="icon icon--lotus" aria-hidden="true"></span>Discover the Teachings</a>
           </div>
         </div>
-        <figure class="hero__art">
-          <img src="images/hero-illustration.png"
-               alt="A peaceful temple-inspired illustration in warm ivory and antique gold"
-               decoding="async" fetchpriority="high" data-optional>
-        </figure>
+      </div>
+    </section>
+
+    <!-- THE ETERNAL TEACHINGS (strip under the hero) -->
+    <section class="eternal" aria-labelledby="eternal-title">
+      <span class="eternal__notch" aria-hidden="true"><span class="icon icon--lotus"></span></span>
+      <div class="container">
+        <h2 id="eternal-title" class="eternal__title">The Eternal Teachings</h2>
+        <ul class="eternal__list">
+          <li><a href="chapter.html?chapter=2"><span class="icon icon--wheel" aria-hidden="true"></span><span><strong>Dharma</strong><small>Live righteously</small></span></a></li>
+          <li><a href="chapter.html?chapter=12"><span class="icon icon--lotus" aria-hidden="true"></span><span><strong>Bhakti</strong><small>Surrender with love</small></span></a></li>
+          <li><a href="chapter.html?chapter=4"><span class="icon icon--infinity" aria-hidden="true"></span><span><strong>Jnana</strong><small>Seek true knowledge</small></span></a></li>
+          <li><a href="chapter.html?chapter=3"><span class="icon icon--scales" aria-hidden="true"></span><span><strong>Karma</strong><small>Act selflessly</small></span></a></li>
+        </ul>
       </div>
     </section>
 
@@ -89,23 +110,31 @@
         </div>
         <ul class="teaching-grid">
           <li class="teaching reveal" style="--i:0">
-            <h3>The Eternal Self</h3>
-            <p>Beneath the changing circumstances of life, the Gita points to a self that is not born and does not die. Knowing this brings steadiness in loss and uncertainty.</p>
+            <span class="icon icon--wheel teaching__icon" aria-hidden="true"></span>
+            <h3>Dharma</h3>
+            <p class="teaching__tag">Live righteously</p>
+            <p>Beneath changing circumstances lies a duty that is truly ours. The Gita invites us to act from our own nature and values, and to meet life’s hardest choices with clarity.</p>
             <a class="text-link" href="chapter.html?chapter=2">Read Chapter 2</a>
           </li>
           <li class="teaching reveal" style="--i:1">
-            <h3>Selfless Action</h3>
+            <span class="icon icon--scales teaching__icon" aria-hidden="true"></span>
+            <h3>Karma</h3>
+            <p class="teaching__tag">Act selflessly</p>
             <p>Karma Yoga: act with full attention and care, while loosening the grip of anxiety about results. Action offered without clinging becomes a path to freedom.</p>
             <a class="text-link" href="chapter.html?chapter=3">Read Chapter 3</a>
           </li>
           <li class="teaching reveal" style="--i:2">
-            <h3>A Steady Mind</h3>
-            <p>The mind can be our closest friend or our greatest obstacle. Through discipline and meditation, the Gita describes how to cultivate calm and clarity.</p>
-            <a class="text-link" href="chapter.html?chapter=6">Read Chapter 6</a>
+            <span class="icon icon--infinity teaching__icon" aria-hidden="true"></span>
+            <h3>Jnana</h3>
+            <p class="teaching__tag">Seek true knowledge</p>
+            <p>Wisdom is more than information. The Gita points to a self that is not born and does not die, and to knowledge that steadies the mind in loss and uncertainty.</p>
+            <a class="text-link" href="chapter.html?chapter=4">Read Chapter 4</a>
           </li>
           <li class="teaching reveal" style="--i:3">
-            <h3>Devotion</h3>
-            <p>Bhakti Yoga: a path of love, trust and surrender, offered to every seeker, whatever their circumstances in life.</p>
+            <span class="icon icon--lotus teaching__icon" aria-hidden="true"></span>
+            <h3>Bhakti</h3>
+            <p class="teaching__tag">Surrender with love</p>
+            <p>A path of love, trust and surrender, offered to every seeker, whatever their circumstances in life.</p>
             <a class="text-link" href="chapter.html?chapter=12">Read Chapter 12</a>
           </li>
         </ul>

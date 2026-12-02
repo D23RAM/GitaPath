@@ -57,7 +57,7 @@ The author's name is shown under each translation.
 Responses are large (full commentaries), so the chapter page loads **10 verses per page**
 (`VERSES_PER_PAGE` in `js/config.js`) instead of up to 78 at once.
 
-## Verify it yourself (30 seconds)
+## API Verfication
 
 Open any page of the site (or any page), open DevTools → Console, and run:
 

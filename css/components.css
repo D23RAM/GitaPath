@@ -1,25 +1,29 @@
 
-/* ---------- Buttons ---------- */
 .btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
-  min-height: 2.9rem; padding: 0.55rem 1.6rem;
-  font-family: var(--font-heading); font-size: 0.82rem; font-weight: 500;
-  letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none;
-  border: 1px solid transparent; border-radius: var(--radius); cursor: pointer;
-  transition: background-color 0.3s var(--ease), color 0.3s var(--ease), border-color 0.3s var(--ease), transform 0.3s var(--ease);
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+  min-height: 3.1rem; padding: 0.6rem 1.6rem;
+  font-family: var(--font-body); font-size: 1.02rem; font-weight: 500;
+  letter-spacing: 0.01em; text-decoration: none;
+  border: 1px solid transparent; border-radius: 0.8rem; cursor: pointer;
+  transition: background-color 0.3s var(--ease), color 0.3s var(--ease), border-color 0.3s var(--ease), transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
 }
 .btn:hover { transform: translateY(-1px); }
 .btn:active { transform: translateY(0); }
+.btn .icon { width: 1.25em; height: 1.25em; }
+.btn .icon--arrow { transition: transform 0.3s var(--ease); }
+.btn:hover .icon--arrow { transform: translateX(3px); }
 
-.btn--primary { background: var(--maroon); color: var(--cream); border-color: var(--maroon); }
-.btn--primary:hover { background: var(--brown); border-color: var(--brown); color: var(--cream); }
+.btn--primary { background: var(--maroon); color: #FBF1DF; border-color: var(--maroon); box-shadow: 0 8px 18px -12px rgba(122, 34, 40, 0.8); }
+.btn--primary:hover { background: #5E181D; border-color: #5E181D; color: #FFF6E6; }
 
-.btn--secondary { background: transparent; color: var(--brown); border-color: var(--gold); }
-.btn--secondary:hover { background: var(--gold-faint); border-color: var(--maroon); color: var(--brown); }
+.btn--secondary { background: rgba(255, 250, 240, 0.35); color: var(--maroon); border-color: var(--maroon); }
+.btn--secondary:hover { background: rgba(122, 34, 40, 0.08); color: var(--maroon); }
+.btn--secondary .icon { color: var(--gold); }
 
-.btn--small { min-height: 2.4rem; padding: 0.35rem 1.1rem; font-size: 0.72rem; }
+.btn--small { min-height: 2.5rem; padding: 0.3rem 1.1rem; font-size: 0.92rem; border-radius: 0.65rem; }
+.btn--large { min-height: 3.4rem; padding-inline: 1.9rem; font-size: 1.08rem; }
 
-.text-link { font-family: var(--font-heading); font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; }
+.text-link { font-family: var(--font-label); font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; }
 
 /* ---------- Ornaments ---------- */
 .ornament { display: flex; align-items: center; gap: var(--space-4); max-width: 16rem; margin: var(--space-4) auto 0; }
@@ -74,7 +78,7 @@
   border: 1px solid var(--gold); border-bottom-width: 2px;
   border-radius: 999px 999px 0 0; /* a small temple arch */
 }
-.chapter-card__label { font-family: var(--font-heading); font-size: 0.74rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--brown-soft); padding-bottom: 0.25rem; }
+.chapter-card__label { font-family: var(--font-label); font-size: 0.74rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--brown-soft); padding-bottom: 0.25rem; }
 .chapter-card__sanskrit { font-size: 1.15rem; color: var(--maroon); line-height: 1.5; }
 .chapter-card__title { font-size: 1.3rem; }
 .chapter-card__meaning { font-style: italic; color: var(--brown-soft); font-size: 0.98rem; line-height: 1.5; }
@@ -96,6 +100,7 @@
 .verse-card:focus-visible { outline: 2px solid var(--maroon); outline-offset: 4px; }
 
 .verse-card__ref {
+  font-family: var(--font-label); font-weight: 500;
   display: inline-block; margin-bottom: var(--space-5);
   font-size: 0.8rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--maroon);
 }
@@ -131,7 +136,7 @@
 .pager__list { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2); }
 .pager__link {
   display: inline-grid; place-items: center; min-width: 2.6rem; min-height: 2.6rem; padding: 0 0.8rem;
-  font-family: var(--font-heading); font-size: 0.8rem; letter-spacing: 0.08em; text-decoration: none; color: var(--brown);
+  font-family: var(--font-label); font-size: 0.8rem; letter-spacing: 0.08em; text-decoration: none; color: var(--brown);
   border: 1px solid var(--gold-faint); border-radius: var(--radius);
   transition: background-color 0.3s var(--ease), border-color 0.3s var(--ease);
 }

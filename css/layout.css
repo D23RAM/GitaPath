@@ -13,28 +13,27 @@
 .section-cta { margin-top: var(--space-7); text-align: center; }
 
 /* ---------- Header ---------- */
-#site-header { min-height: 4.5rem; } /* reserve space until the header is injected */
+#site-header { min-height: 5rem; } /* reserve spacewe until the header is injected */
 
 .site-header {
   position: sticky; top: 0; z-index: 50;
-  background: rgba(248, 241, 227, 0.94);
-  backdrop-filter: blur(6px);
-  border-bottom: 1px solid var(--gold-line);
+  background: rgba(252, 237, 214, 0.93);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--gold-faint);
 }
-.site-header__inner {
-  display: flex; align-items: center; justify-content: space-between;
-  min-height: 4.5rem; gap: var(--space-5);
-}
+.site-header__inner { display: flex; align-items: center; min-height: 5rem; gap: var(--space-5); }
 
+/* Brand: gold Om mwark + wordmark */
 .brand { display: inline-flex; align-items: center; gap: var(--space-3); text-decoration: none; color: var(--brown); }
-.brand__logo { width: 2rem; height: auto; }
-.brand__name { font-family: var(--font-heading); font-size: 1.35rem; font-weight: 600; letter-spacing: 0.12em; }
+.brand__mark { font-family: var(--font-sanskrit); font-size: 2.5rem; line-height: 1; color: #B98A36; font-weight: 500; transform: translateY(-0.04em); }
+.brand__name { font-family: var(--font-heading); font-size: 1.85rem; font-weight: 400; letter-spacing: 0.005em; line-height: 1; }
+.site-header__divider { display: none; width: 1px; height: 2.3rem; background: var(--gold-line); }
 
 /* Hamburger button (mobile) */
 .nav-toggle {
-  display: inline-flex; flex-direction: column; justify-content: center; gap: 5px;
+  display: inline-flex; flex-direction: column; justify-content: center; gap: 5px; margin-left: auto;
   width: 2.75rem; height: 2.75rem; padding: 0 0.7rem;
-  background: transparent; border: 1px solid var(--gold-line); border-radius: var(--radius); cursor: pointer;
+  background: transparent; border: 1px solid var(--gold-line); border-radius: 0.6rem; cursor: pointer;
   transition: background-color 0.25s var(--ease);
 }
 .nav-toggle:hover { background: var(--gold-faint); }
@@ -43,11 +42,13 @@
 .nav-toggle[aria-expanded='true'] .nav-toggle__bar:nth-child(2) { opacity: 0; }
 .nav-toggle[aria-expanded='true'] .nav-toggle__bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
-/* Navigation – mobile first: a dropdown panel */
+.site-header__ornament { display: none; }
+
+/* Navigation – mobile first: a drweopdown panel */
 .site-nav {
   display: none;
   position: absolute; left: 0; right: 0; top: 100%;
-  background: var(--paper);
+  background: #FDF3E1;
   border-bottom: 1px solid var(--gold-line);
   box-shadow: var(--shadow-soft);
   padding: var(--space-3) 1.25rem var(--space-5);
@@ -56,31 +57,36 @@
 .site-nav__list { display: flex; flex-direction: column; }
 .site-nav__link {
   display: block; padding: var(--space-3) var(--space-2);
-  font-family: var(--font-heading); font-size: 0.92rem; letter-spacing: 0.1em; text-transform: uppercase;
-  text-decoration: none; color: var(--brown);
+  font-size: 1.05rem; text-decoration: none; color: var(--brown);
   border-bottom: 1px solid var(--gold-faint);
 }
 .site-nav__list li:last-child .site-nav__link { border-bottom: 0; }
 .site-nav__link:hover { color: var(--maroon); }
 .site-nav__link[aria-current='page'] { color: var(--maroon); font-weight: 600; }
 
-/* Navigation – desktop: inline links with a gold underline for the active page */
+/* Navigation – desktop: inline serif links, maroon underline on the current page */
 @media (min-width: 60em) {
   .nav-toggle { display: none; }
+  .site-header__divider { display: block; }
   .site-nav { display: block; position: static; background: none; border: 0; box-shadow: none; padding: 0; }
-  .site-nav__list { flex-direction: row; gap: var(--space-5); }
+  .site-nav__list { flex-direction: row; gap: clamp(1.1rem, 2.4vw, 2.6rem); }
   .site-nav__link {
     position: relative; padding: var(--space-2) 0; border-bottom: 0;
-    font-size: 0.78rem; letter-spacing: 0.14em;
+    font-size: 1.04rem;
   }
   .site-nav__link::after {
-    content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 2px;
-    background: var(--gold); transform: scaleX(0); transform-origin: center;
+    content: ''; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px;
+    background: var(--maroon); transform: scaleX(0); transform-origin: center;
     transition: transform 0.35s var(--ease);
   }
   .site-nav__link:hover::after, .site-nav__link:focus-visible::after,
   .site-nav__link[aria-current='page']::after { transform: scaleX(1); }
-  .site-nav__link[aria-current='page']::after { background: var(--saffron); }
+}
+/* A fine gold rule ending in a lotus, as in the dqesign mock (wide screens only) */
+@media (min-width: 74em) {
+  .site-header__ornament { display: flex; flex: 1; align-items: center; gap: var(--space-4); color: var(--gold); margin-left: var(--space-4); }
+  .site-header__ornament::before { content: ''; flex: 1; height: 1px; background: var(--gold-line); }
+  .site-header__ornament .icon { width: 2.2rem; height: 2.2rem; }
 }
 
 /* ---------- Footer ---------- */
@@ -102,7 +108,7 @@
   .site-footer__links { justify-content: end; }
 }
 
-/* A row of slender temple arches along the top edge of the footer */
+/* A row of slender temple arches along the toqp edge of the footer */
 .arcade {
   height: 16px; margin-top: -16px;
   background-image: radial-gradient(ellipse 12px 15px at 50% 100%, transparent 0 92%, var(--gold-line) 92% 100%, var(--parchment) 100%);

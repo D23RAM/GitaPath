@@ -8,13 +8,6 @@
  *   GET /chapter/:ch       -> one chapter object
  *   GET /slok/:ch/:sl      -> one verse object
  *
- * Design notes
- *  - Every request has a timeout and is cached in memory (including in-flight requests),
- *    so several modules can ask for the same data without duplicate network calls.
- *  - Failed requests are NOT cached, so "Try again" buttons really retry.
- *  - Raw API objects are normalised into small predictable shapes. The API does not
- *    guarantee every field on every record, so each field has a safe fallback.
- */
 
 import { API_BASE_URL, TOTAL_CHAPTERS, REQUEST_TIMEOUT_MS } from './config.js';
 
@@ -28,9 +21,6 @@ export class ApiError extends Error {
   }
 }
 
-/* ------------------------------------------------------------------ */
-/* Low-level request helper                                            */
-/* ------------------------------------------------------------------ */
 
 const cache = new Map(); // path -> Promise<json>
 
