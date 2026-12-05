@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Favorites & Notes – GitaPath</title>
+    <meta name="description" content="Your saved verses and personal notes, stored privately in your browser.">
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header id="site-header"></header>
+
+    <main id="main" class="container">
+
+        <section>
+            <h1 class="orn">Your Library</h1>
+
+            <p class="muted">
+                Saved only in this browser (Local Storage). Clearing site data removes it.
+            </p>
+
+            <h2>Saved verses</h2>
+
+            <div
+                id="fav-list"
+                class="grid"
+                style="grid-template-columns:1fr"
+            ></div>
+        </section>
+
+        <section>
+            <h2>Personal notes</h2>
+
+            <div id="note-list" class="grid"></div>
+        </section>
+
+        <section>
+            <h2>Recently viewed chapters</h2>
+
+            <div id="recent-list"></div>
+        </section>
+
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module" src="js/favorites.js"></script>
+</body>
+</html>

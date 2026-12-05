@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>GitaPath – API check (developer tool)</title>
+  <style>
+    body { font: 15px/1.5 system-ui, sans-serif; max-width: 60rem; margin: 2rem auto; padding: 0 1rem; color: #34251d; background: #f8f1e3; }
+    h1 { font-size: 1.4rem; } h2 { font-size: 1.1rem; margin-top: 2rem; }
+    table { border-collapse: collapse; width: 100%; } td, th { border: 1px solid #c49a45; padding: .35rem .6rem; text-align: left; vertical-align: top; }
+    .ok { color: #1b6e2d; font-weight: 600; } .fail { color: #a32020; font-weight: 600; } .warn { color: #946200; font-weight: 600; }
+    button { font: inherit; padding: .5rem 1rem; background: #d97726; color: #fff; border: 0; border-radius: .3rem; cursor: pointer; }
+    code { background: #efe3c8; padding: 0 .25rem; }
+  </style>
+</head>
+<body>
+  <h1>GitaPath – live API check</h1>
+  <p>Developer tool (not part of the shipped site pages). Serve the project over HTTP
+     (<code>npm start</code> → <a href="http://localhost:8080/dev/api-check.html">localhost:8080/dev/api-check.html</a>),
+     then press the button. A "blocked or offline" result means the request failed in the browser:
+     either no connection or a CORS block — the Network tab will tell you which.</p>
+  <button id="run" type="button">Run checks</button>
+
+  <h2>1. Raw endpoint probes</h2>
+  <table id="raw"><thead><tr><th>Request</th><th>Result</th><th>Details</th></tr></thead><tbody></tbody></table>
+
+  <h2>2. api.js module (what the app actually uses)</h2>
+  <table id="mod"><thead><tr><th>Call</th><th>Result</th><th>Details</th></tr></thead><tbody></tbody></table>
+
+  <h2>3. Glossary article titles (Wikimedia)</h2>
+  <table id="wiki"><thead><tr><th>Title requested</th><th>Result</th><th>Resolved title / details</th></tr></thead><tbody></tbody></table>
+
+  <script type="module" src="./api-check.js"></script>
+</body>
+</html>
