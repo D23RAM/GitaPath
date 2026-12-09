@@ -1,0 +1,22 @@
+[
+{"q":"Who speaks the teachings of the Bhagavad Gita to Arjuna?","o":["Vyasa","Krishna","Bhishma","Yudhishthira"],"a":1,"e":"Krishna, serving as Arjuna's charioteer, delivers the teachings."},
+{"q":"On which battlefield does the Gita's conversation take place?","o":["Lanka","Ayodhya","Kurukshetra","Dwarka"],"a":2,"e":"The dialogue is set at Kurukshetra, just before the war begins."},
+{"q":"Who narrates the dialogue to the blind king Dhritarashtra?","o":["Sanjaya","Vidura","Drona","Kripa"],"a":0,"e":"Sanjaya reports the events and the conversation to Dhritarashtra."},
+{"q":"How many chapters does the Bhagavad Gita have?","o":["12","16","18","24"],"a":2,"e":"The Gita has 18 chapters."},
+{"q":"Chapter 1 is traditionally titled 'Arjuna Vishada Yoga'. What does it describe?","o":["Arjuna's grief and hesitation","Krishna's universal form","The end of the war","Arjuna's coronation"],"a":0,"e":"Vishada means despair; Arjuna loses heart at the sight of his kin on both sides."},
+{"q":"Which chapter is titled 'Sankhya Yoga' and contains the core teaching on the self?","o":["Chapter 1","Chapter 2","Chapter 5","Chapter 9"],"a":1,"e":"Chapter 2 begins Krishna's teaching and introduces the imperishable self and the idea of equanimity."},
+{"q":"Verse 2.47 says you have a right to...","o":["Only your actions, not their fruits","The fruits of every action","Rest from all duty","Choose your own birth"],"a":0,"e":"It teaches acting without being driven by the results (Karma Yoga)."},
+{"q":"What does 'karma' mean in its basic sense?","o":["Knowledge","Action","Devotion","Liberation"],"a":1,"e":"Karma literally means action."},
+{"q":"Which chapter is called 'Karma Yoga'?","o":["Chapter 3","Chapter 7","Chapter 12","Chapter 15"],"a":0,"e":"Chapter 3 is titled Karma Yoga, the yoga of action."},
+{"q":"Which chapter is called 'Bhakti Yoga', the path of devotion?","o":["Chapter 4","Chapter 8","Chapter 12","Chapter 18"],"a":2,"e":"Chapter 12 is titled Bhakti Yoga."},
+{"q":"What does 'jnana' mean?","o":["Duty","Knowledge","Fear","Sacrifice"],"a":1,"e":"Jnana means knowledge; Jnana Yoga is the path of knowledge."},
+{"q":"What does 'moksha' mean?","o":["Wealth","Pleasure","Liberation","Duty"],"a":2,"e":"Moksha is liberation from the cycle of birth and death."},
+{"q":"In Chapter 11, what does Krishna reveal to Arjuna?","o":["A secret weapon","His universal form","The future king","A hidden city"],"a":1,"e":"Chapter 11 (Vishwaroopa Darshana) shows the universal form."},
+{"q":"Which three gunas are discussed in the Gita (notably Chapter 14)?","o":["Sattva, rajas, tamas","Dharma, artha, kama","Brahma, Vishnu, Shiva","Past, present, future"],"a":0,"e":"Sattva, rajas and tamas are the three qualities of nature."},
+{"q":"According to Chapter 2, what is the nature of the self (atman)?","o":["Born with the body and gone with it","Unborn and not destroyed when the body dies","Created anew each day","Dependent on wealth"],"a":1,"e":"Verse 2.20 describes the self as unborn, eternal and not slain when the body is slain."},
+{"q":"Which chapter is titled 'Dhyana Yoga', the yoga of meditation?","o":["Chapter 2","Chapter 6","Chapter 10","Chapter 14"],"a":1,"e":"Chapter 6 is Dhyana Yoga."},
+{"q":"Verse 6.35 says the restless mind can be controlled through...","o":["Practice and detachment","Wealth and fame","Avoiding all action","Sleep"],"a":0,"e":"Abhyasa (practice) and vairagya (detachment) are named."},
+{"q":"According to verse 2.48, what is called yoga?","o":["Equanimity","Fasting","Travel","Debate"],"a":0,"e":"Being even-minded in success and failure is called yoga."},
+{"q":"Chapter 4 includes the verse about Krishna manifesting when dharma declines. Which verse is it?","o":["4.7","1.1","11.32","18.78"],"a":0,"e":"Verse 4.7 begins 'Whenever there is a decline of dharma...'."},
+{"q":"Which chapter ends the Gita and is titled 'Moksha Sanyasa Yoga'?","o":["Chapter 16","Chapter 17","Chapter 18","Chapter 1"],"a":2,"e":"Chapter 18 is the final chapter."}
+]

@@ -1,5 +1,5 @@
 /** Shared site chrome: header, mobile nav, footer. Imported by every page script. */
-const LINKS = [['index.html', 'Home'], ['chapters.html', 'Explore Chapters'], ['index.html#teachings', 'Teachings'], ['favorites.html', 'My Favorites']];
+const LINKS = [['index.html', 'Home'], ['chapters.html', 'Explore Chapters'], ['index.html#teachings', 'Teachings'], ['search.html', 'Search'], ['quiz.html', 'Daily Quiz'], ['favorites.html', 'My Favorites']];
 const file = location.pathname.split('/').pop() || 'index.html';
 const current = file === 'chapter.html' ? 'chapters.html' : file;
 
@@ -20,6 +20,6 @@ if (header) {
 
 const footer = document.getElementById('site-footer');
 if (footer) {
-  footer.innerHTML = `<div class="container"><p><strong>© 2026 GitaPath 🇸🇷 👩🏻‍💻 Dija Ramsoedit 🇸🇷 👩🏻‍💻 Final Project BYU Winter 2026.</strong></p>
+  footer.innerHTML = `<div class="container"><p><strong>GitaPath</strong> – an independent educational project; not affiliated with any religious organisation.</p>
     <p>Verse data: <a href="https://vedicscriptures.github.io/">Vedic Scriptures API</a>. English translation: Shri Purohit Swami, via that API.</p></div>`;
 }
