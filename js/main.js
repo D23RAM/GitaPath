@@ -20,6 +20,6 @@ if (header) {
 
 const footer = document.getElementById('site-footer');
 if (footer) {
-  footer.innerHTML = `<div class="container"><p><strong>GitaPath</strong> – an independent educational project; not affiliated with any religious organisation.</p>
+  footer.innerHTML = `<div class="container"><p><strong>GitaPath</strong> - ©2026 🇸🇷👩🏻‍💻 Dija Ramsoedit 👩🏻‍💻🇸🇷</p>
     <p>Verse data: <a href="https://vedicscriptures.github.io/">Vedic Scriptures API</a>. English translation: Shri Purohit Swami, via that API.</p></div>`;
 }
